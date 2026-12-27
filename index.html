@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en" translate="yes">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<title>
+			THE OMNIGLOTAT
+		</title>
+		<meta name="description" content="Two layers of text." />
+		<link rel="preload" href="fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+		<link rel="stylesheet" href="styles.css" />
+		<script defer src="https://cdn.jsdelivr.net/npm/@tsparticles/preset-bubbles@4/tsparticles.preset.bubbles.bundle.min.js">
+		</script>
+		<script defer src="https://cdn.jsdelivr.net/npm/@tsparticles/palette-monochrome-noir@4/tsparticles.palette.palette-noir.min.js">
+		</script>
+		<script src="wave.js" defer>
+		</script>
+		<script src="languages.js" defer></script>
+		<script src="script.js" defer>
+		</script>
+		<script src="principles.js?v=2" defer>
+
+		</script>
+	</head>
+	<body>
+		<header>
+			<!-- LOGO -->
+			<svg id="logo" viewBox="0 0 32 32" aria-hidden="true">
+				<circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="3" />
+				<circle cx="16" cy="16" r="4" fill="currentColor" />
+			</svg>
+				<h1>
+					THE OMNIGLOTAT
+				</h1>
+				<div class="header-links">
+					<a href="/compendium">COMPENDIUM</a><a href="#community">COMMUNITY</a>
+				</div>
+		</header>
+		<main>
+			<section
+                id="stage"
+                tabindex="0"
+                aria-label="Reveal area. Move the pointer, drag a finger, or use the arrow keys."
+            >
+				<div class="back" id="backCipher" aria-hidden="true">
+				</div>
+				<canvas id="cipher" aria-hidden="true">
+				</canvas>
+				<!-- The hidden text.  here; it is painted into the lens and scrambled around it. -->
+				<article id="layerA">
+					<div id="tsparticles">
+					</div>
+					<div id="text">
+						<h2>
+							The linguistic limitations in media of mass consumption has brought imbalance to people's access to cultural and artistic works.
+						</h2>
+						<p>
+							As a countermeasure, translation and localisation practices have steadily increased. These, however, do not solve the flaws ingrained in the designs with limited reach.
+						</p>
+						<p>
+							Image, sound, rhythm, and interaction should share the weight of meaning. For everyone.
+						</p>
+					</div>
+				</article>
+				<div id="lens" aria-hidden="true">
+					<div class="back" id="backHidden">
+					</div>
+					<canvas id="glass">
+					</canvas>
+					<canvas id="focus">
+					</canvas>
+					<i id="dot"></i>
+				</div>
+				<a id="down" href="#omniblack" aria-label="Next section">↓</a>
+			</section>
+			<nav aria-label="Language">
+				<div id="list" class="notranslate" translate="no">
+				</div>
+				<p id="status" role="status">
+				</p>
+			</nav>
+		</main>
+		<section id="omniblack">
+			<h2>
+				The Omniglotat
+			</h2>
+			<p>
+				Expressed as a subject, as a shape, identity, artistic philosophy or design principles; Is the ideal solution for breaching the dissonance in the experience of every possible human from the root design in any work that could bring value through its own existence or derived.
+			</p>
+		</section>
+		<section id="omniwhite">
+			<h2>
+				THE UNIVERSAL INTERFACE
+			</h2>
+			<p>
+				The omniglotat understands the anthropologic benefits that come from not only slenderizing the wall of lexicons, but sharing its limits as principle. Creating a unified experience that anyone could start from instead of adapting malpractices and mistakes.
+			</p>
+		</section>
+		<section id="principles">
+			<canvas id="wave" aria-hidden="true">
+			</canvas>
+			<hr>
+			<div class="principles-grid">
+				<div class="texts">
+					<div class="principle" data-img="imgs/one.webp" data-alt="00101010100010100010000">
+						<h2>
+							∫. NO ONE GETS FIRST; NO ONE GETS LAST
+						</h2>
+						<hr>
+						<p>
+							All cultures, despite of access, despite of wealth, shall be united and given the same access to art, to poetry, to literature, to thought, to resonance; As any wealthy, lucky, empowered being has. Everyone can meaningfully participate but not everyone should understand identically.
+						</p>
+					</div>
+					<div class="principle" data-img="imgs/two.webp" data-alt="00000111001010010111011010">
+						<hr>
+						<h2>
+							∫∫. A CELL INTERLINKED AS WHOLE
+						</h2>
+						<hr>
+						<p>
+							A set of systems are not sustainable independently, they must all reference each other, power each other, shift, twist, turn, and recover from each other. A cell interlinked with many cells create muscle; and a thought that sings through mountains craters when conjoined with thousands of itself.
+						</p>
+					</div>
+					<div class="principle" data-img="imgs/three.webp" data-alt="11111010000101011011101000101">
+						<hr>
+						<h2>
+							∫∫∫. DESTROY THE STAGNANT SELF
+						</h2>
+						<hr>
+						<p>
+							A revolution, a change, a challenge, an encryption, a sabotage, an abstraction, an universality. Never stop creating machines of change. Kill the methods and tools that don't disrupt uneven inequity, and if you can't kill it. Stab it.
+						</p>
+					</div>
+				</div>
+				<!-- data-extra: optional images that only appear during the shuffle, comma separated -->
+				<figure class="stage" data-extra="imgs/extra1.webp,imgs/extra2.webp,imgs/extra3.webp,imgs/extra4.webp">
+					<img src="imgs/one.webp" alt="00101010100010100010000">
+				</figure>
+			</div>
+		</section>
+		<section id="translationvslocalization">
+			<div class="translation">
+				<h2>
+					TRANSLATION
+				</h2>
+				<p>
+					Translation understands the process of passing a message (or reality) from one starting language <b>A</b> to another equivalent objective language <b>B</b>. It gets categorized into three shapes;
+				</p>
+				<br>
+				<p>
+					¹ <b>Interlinguistic translation:</b> Transferring between two distinct languages (for example, english to spanish).
+				</p>
+				<br>
+				<p>
+					² <b>Intralinguistic translation:</b> Transferring the message in its own language (for example, rephrase or simplify).
+				</p>
+				<br>
+				<p>
+					³ <b>Intersemiotic translation [or transmutation]:</b> Transferring through different systems or symbols (for example, turn a text into a painting or movie).
+				</p>
+			</div>
+			<div class="localization">
+				<h2>
+					LOCALIZATION
+				</h2>
+				<p>
+					Localization understands the process of adapting a message or content from one culture, region, or demographies <b>[Origin]</b> to another of equivalence account <b>[Target]</b>.
+				</p>
+				<br>
+				<p>
+					The main difference (and complexity) compared to translation lies in the deep understanding of the target language's nuance that needs to be presented, or in the creation of an equivalent idea. This is important when addressing countries that share or have distinct dialects, rhetoric, or cultural codes.
+				</p>
+				<br>
+				<p>
+					Locali<b>Z</b>ation (which differs from locali<b>S</b>ation – [the process of determining where an object exists in a mathematical space]) is sometimes referred to as L10N in coding spaces as a shorthand.
+				</p>
+			</div>
+		</section>
+		<section id="glossolalia">
+			<h1>
+				THE GLOSSOLALIA
+			</h1>
+			<p>
+				The Pentecostal branch of Christianity embraces the religious practice of speaking in an unknown human language. Glossolalia is the term for uttering or fluently verbalising speech-like sounds that do not correspond to any known human language or produce any tangible linguistic meaning.
+			</p>
+			<br>
+			<p>
+				γλωσσολαλία (glossolalía) γλῶσσα (glossa) tongue, language and λαλέω (laleō) 'to speak. Xenoglossy is commonly mentioned when talked about glossolalia, this however, refers to the tongue to be real; Unbeknownst to the speaker, much closer to divine or miraculous intervention.
+			</p>
+			<b>
+			<p>
+				SPEAK WITHOUT SPEAKING
+			</p>
+			<p>
+				HEAR WITHOUT HEARING
+			</p>
+			<p>
+				CREATE A LANGUAGE NO ONE CAN LEARN
+			</p>
+			</b><br>
+			<p>
+				A sound with no language set everyone to the same level, depending on subtitles, or motion. See for reference: Letter to a suicidal girl. Which creates a false language to let everyone experience it through subtitles keeping tone, timing, rythm, and expressions.
+			</p>
+		</section>
+		<section id="reticence">
+			<h1>
+				THE RETICENCE
+			</h1>
+			<p>
+				The absolute opposite of talking, in the depth of silence all information come from pure senses. Eyes, nose, touch, the soothing ripples of fields of grass you hear can make you feel the fresh air in your face. The gray and indigo clouds from afar make your skin shivers.
+			</p>
+			<b>
+			<p>
+				SEE WITHOUT SEEING
+			</p>
+			<p>
+				TOUCH WITHOUT TOUCHING
+			</p>
+			<p>
+				TELL ME EVERYTHING WHILE TELLING NOTHING
+			</p>
+			</b><br>
+			<p>
+				A composite of everything but noise,
+			</p>
+		</section>
+		<section id="cta">
+			<h1>
+				How would <b>you</b> create this Omniglotat website?
+			</h1>
+			<h2>
+				GO FORTH, CREATE ANEW.
+			</h2>
+		</section>
+		<script src="strings.js" defer>
+
+		</script>
+		<footer class="site-footer">
+		<a href="#top">TOP</a><a href="/compendium">COMPENDIUM</a><a href="https://twitter.com/dieclick1" target="_blank">TWITTER</a>
+	</footer>
+	</body>
+</html>
